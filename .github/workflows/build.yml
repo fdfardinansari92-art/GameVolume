@@ -9,6 +9,6 @@ jobs:
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.9' }
-      - run: unzip -o "Luci_Ultimate_Source (1).zip"  && cd GameVolume && gradle assembleDebug
+      - run: unzip -o LuciUltimate_v3.1.zip && cd LuciUltimate && gradle assembleDebug
       - uses: actions/upload-artifact@v4
-        with: { name: Luci-apk, path: GameVolume/app/build/outputs/apk/debug/app-debug.apk }
+        with: { name: Luci-v3.1-apk, path: LuciUltimate/app/build/outputs/apk/debug/app-debug.apk }
